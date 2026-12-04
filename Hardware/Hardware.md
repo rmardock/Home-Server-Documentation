@@ -11,6 +11,6 @@
 - Boot Drive - `PNY CS900 500GB SSD`
   - Mounted at: /
 - Storage Drive 1 - `Seagate Barracuda 3TB HDD 3.5"`
-  - Mounted at /media/3TB_HDD
+  - Mounted at: /media/3TB_HDD
 - Storage Drive 2 - `Seagate Expansion Desktop 4TB HDD`
-  - Mounted at /media/4TB_EXT
+  - Mounted at: /media/4TB_EXT
