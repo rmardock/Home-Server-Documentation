@@ -26,7 +26,8 @@
 ###### *Vaultwarden*
 > Hostname - `vaultwarden`
 > IP Address - `192.168.1.206`
-###### *docker_vlan*
+### Docker Networks
+###### *docker_macvlan*
 > Network mode - `macvlan`
 > Parent Interface - `enp1s0`
 > Gateway - `192.168.1.1`
